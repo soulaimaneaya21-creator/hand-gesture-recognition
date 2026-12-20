@@ -4,7 +4,7 @@ import pandas as pd
 from pathlib import Path
 
 # Chemin du fichier CSV
-DATA_PATH = Path("data/raw/landmarks.csv")
+DATA_PATH = Path("data/raw/landmarks_11_gestures.csv")
 
 # Lire le dataset
 df = pd.read_csv(DATA_PATH)
