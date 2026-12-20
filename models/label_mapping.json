@@ -1,0 +1,20 @@
+{
+    "Call": 0,
+    "Dislike": 1,
+    "Fist": 2,
+    "Four": 3,
+    "Heart": 4,
+    "Like": 5,
+    "Mute": 6,
+    "OK": 7,
+    "One": 8,
+    "Palm": 9,
+    "Peace": 10,
+    "Peace_inv": 11,
+    "Rock": 12,
+    "Stop": 13,
+    "Stop_inv": 14,
+    "Three": 15,
+    "Two_up": 16,
+    "Two_up_inv": 17
+}
